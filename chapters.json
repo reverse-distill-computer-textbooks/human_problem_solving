@@ -1,0 +1,87 @@
+[
+  {
+    "file": "README.md",
+    "title": "Human Problem Solving",
+    "part": "Start"
+  },
+  {
+    "file": "CHAPTERS.md",
+    "title": "Study index",
+    "part": "Start"
+  },
+  {
+    "file": "intro.md",
+    "title": "Introduction · Explaining a process rather than a result",
+    "part": "Orientation"
+  },
+  {
+    "file": "lesson01.md",
+    "title": "Study lesson 1 · Components of an information processor",
+    "part": "Foundations · Guide group"
+  },
+  {
+    "file": "lesson02.md",
+    "title": "Study lesson 2 · Task environment and problem representation",
+    "part": "Foundations · Guide group"
+  },
+  {
+    "file": "lesson03.md",
+    "title": "Study lesson 3 · Search, operators, and means–ends analysis",
+    "part": "Foundations · Guide group"
+  },
+  {
+    "file": "lesson04.md",
+    "title": "Study lesson 4 · Reasoning with symbolic arithmetic constraints",
+    "part": "Arithmetic study · Guide group"
+  },
+  {
+    "file": "lesson05.md",
+    "title": "Study lesson 5 · Single-subject protocols and wider comparison",
+    "part": "Arithmetic study · Guide group"
+  },
+  {
+    "file": "lesson06.md",
+    "title": "Study lesson 6 · Formal logic as a task",
+    "part": "Logic study · Guide group"
+  },
+  {
+    "file": "lesson07.md",
+    "title": "Study lesson 7 · Planning and problem-solving episodes",
+    "part": "Logic study · Guide group"
+  },
+  {
+    "file": "lesson08.md",
+    "title": "Study lesson 8 · Chess as a demanding symbolic task",
+    "part": "Chess study · Guide group"
+  },
+  {
+    "file": "lesson09.md",
+    "title": "Study lesson 9 · Selective search and perceptual structure",
+    "part": "Chess study · Guide group"
+  },
+  {
+    "file": "lesson10.md",
+    "title": "Study lesson 10 · A unified account and its limits",
+    "part": "Theory · Guide group"
+  },
+  {
+    "file": "lesson11.md",
+    "title": "Study lesson 11 · Model comparison and reproducibility",
+    "part": "Theory · Guide group"
+  },
+  {
+    "file": "history.md",
+    "title": "Historical addendum · Symbols, search, and the development of AI",
+    "part": "Historical context"
+  },
+  {
+    "file": "examples.md",
+    "title": "Runnable Python and Rust search lab",
+    "part": "Practice"
+  },
+  {
+    "file": "REFERENCES.md",
+    "title": "Sources and scope",
+    "part": "Practice"
+  }
+]

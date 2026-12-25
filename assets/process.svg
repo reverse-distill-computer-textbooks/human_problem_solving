@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 300" role="img" aria-labelledby="title">
+<title id="title">Model, decisions, and observed behavior</title><rect width="830" height="300" rx="18" fill="#eef8f5"/>
+<g fill="#fff" stroke="#346765" stroke-width="2"><rect x="20" y="38" width="230" height="80" rx="9"/><rect x="300" y="38" width="230" height="80" rx="9"/><rect x="580" y="38" width="230" height="80" rx="9"/><rect x="300" y="205" width="230" height="65" rx="9" stroke-dasharray="5 4"/></g>
+<g fill="none" stroke="#346765" stroke-width="3"><path d="M250 78h43 M530 78h43 M695 118v119h-158"/></g>
+<g fill="#346765"><path d="M286 71l13 7-13 7z M566 71l13 7-13 7z M544 230l-13 7 13 7z"/></g>
+<g font-family="system-ui,sans-serif" fill="#183739" text-anchor="middle">
+<text x="135" y="68" font-size="22">Task environment</text><text x="135" y="96" font-size="16">Goal and legal actions</text>
+<text x="415" y="68" font-size="22">Problem space</text><text x="415" y="96" font-size="16">States and operators</text>
+<text x="695" y="68" font-size="22">Model decisions</text><text x="695" y="96" font-size="16">Predicted trace</text>
+<text x="415" y="232" font-size="20">Compare observations</text><text x="415" y="253" font-size="15">Independent empirical evidence</text></g></svg>
